@@ -1,2 +1,2 @@
 # Restaurant Page
-Tasks: Add Restaurant Page Descriptions
+TODO: Add Restaurant Page Descriptions
