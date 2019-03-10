@@ -10,9 +10,9 @@ Contributors:
 
 #
 **The Wiki is divided into the sections below**
-* Running the Project: Things you need to do to run this application on your local machine.
-* Search Page: The home page of this application and first page the user visits.
-* Results Page: Displaying all search results and photos on a single page.
-* Restaurant Page: Displaying information of an individual restaurant the user selected from the Results Page.
-* Recipe Page: Displaying information of an individual recipe the user selected from the Results Page.
-* List Management Pages: Displaying the items in the three user-created lists: Favorites, To Explore, and Do Not Show.
+* **Running the Project**: Things you need to do to run this application on your local machine.
+* **Search Page**: The home page of this application and first page the user visits.
+* **Results Page**: Displaying all search results and photos on a single page.
+* **Restaurant Page**: Displaying information of an individual restaurant the user selected from the Results Page.
+* **Recipe Page**: Displaying information of an individual recipe the user selected from the Results Page.
+* **List Management Pages**: Displaying the items in the three user-created lists: Favorites, To Explore, and Do Not Show.
