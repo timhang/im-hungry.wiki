@@ -9,7 +9,7 @@ Contributors:
 * Weihang Zhang
 
 #
-**The Wiki is divided into the sections below**
+**This wiki is divided into the sections below**
 * **[Running the Project](https://github.com/timhang/im-hungry/wiki/0.-Running-the-Project)**: Things you need to do to run this application on your local machine.
 * **[Search Page](https://github.com/timhang/im-hungry/wiki/1.-Search-Page)**: The home page of this application and first page the user visits.
 * **[Results Page](https://github.com/timhang/im-hungry/wiki/2.-Results-Page)**: Displaying all search results and photos on a single page.
