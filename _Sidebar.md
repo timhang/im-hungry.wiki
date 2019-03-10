@@ -1,4 +1,4 @@
-"I'm Hungry" Documentation
+'I'm Hungry' Documentation
 
 [Running the Project](https://github.com/timhang/im-hungry/wiki/0.-Running-the-Project)
 
