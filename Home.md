@@ -16,3 +16,6 @@ Contributors:
 * **[Restaurant Page](https://github.com/timhang/im-hungry/wiki/3.-Restaurant-Page)**: Displaying information of an individual restaurant the user selected from the Results Page.
 * **[Recipe Page](https://github.com/timhang/im-hungry/wiki/4.-Recipe-Page)**: Displaying information of an individual recipe the user selected from the Results Page.
 * **[List Management Pages](https://github.com/timhang/im-hungry/wiki/5.-List-Management-Pages)**: Displaying the items in the three user-created lists: Favorites, To Explore, and Do Not Show.
+
+#
+This wiki is created by Weihang Zhang
